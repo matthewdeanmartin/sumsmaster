@@ -1,5 +1,7 @@
 # Sumsmaster
 
+[Product page](https://matthewdeanmartin.github.io/sumsmaster/)
+
 <!-- TODO (generated from template — delete this block once done)
   - [ ] Replace this description with a real one-paragraph summary
   - [ ] Update pyproject.toml [project] keywords with real search terms

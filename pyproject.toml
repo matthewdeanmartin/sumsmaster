@@ -25,7 +25,7 @@ dependencies = []
 Repository = "https://github.com/matthewdeanmartin/sumsmaster"
 Documentation = "https://sumsmaster.readthedocs.io/en/latest/"
 Changelog = "https://github.com/matthewdeanmartin/sumsmaster/blob/main/CHANGELOG.md"
-homepage = "https://github.com/matthewdeanmartin/sumsmaster"
+homepage = "https://matthewdeanmartin.github.io/sumsmaster/"
 issues = "https://github.com/matthewdeanmartin/sumsmaster/issues/"
 
 [project.scripts]
