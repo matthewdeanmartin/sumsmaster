@@ -14,6 +14,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   practice sessions with per-trick progress and mastery tracking,
   pause/resume, a trick browser, and the coverage report.
 
+### Changed
+
+- README explains how to run from a git clone with only the standard library
+
 ## [0.1.0] - 2026-04-26
 
 ### Added

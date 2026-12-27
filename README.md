@@ -20,7 +20,8 @@
   - [ ] Update CHANGELOG.md 0.1.0 entry with real release notes
 -->
 
-A Python project with quality gates
+Practice mental arithmetic by learning the tricks behind it. Sumsmaster picks problems for the trick you are working on
+and tracks which ones you have mastered. It has no third-party dependencies.
 
 ## Installation
 
@@ -33,6 +34,18 @@ Or with pip:
 ```bash
 pip install sumsmaster
 ```
+
+### Run from a git clone, without installing
+
+This needs only Python and tkinter: no pip, no virtual environment and no access to PyPI.
+
+```bash
+git clone https://github.com/matthewdeanmartin/sumsmaster.git
+cd sumsmaster
+python -m sumsmaster gui
+```
+
+No git? Use **Code > Download ZIP** on GitHub, unzip it, and run the last command in that folder.
 
 ## Usage
 
